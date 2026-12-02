@@ -11,8 +11,8 @@ public class ClientsAccount {
         System.out.println();
 
         System.out.println("========Client01========");
-        client01.setOwnerName("");
         client01.setOwnerName("Danilo Bernardo Alves");
+        client01.setOwnerName("");
         client01.deposit(1000.0);
 
         if (client01.withdraw(750.0)) {
@@ -28,7 +28,6 @@ public class ClientsAccount {
         }
         else {
             System.out.println("withdraw failed! insufficient funds!");
-            System.out.println("Your balance amount : " + client01.getBalance());
         }
 
         client01.showAccount();
@@ -63,9 +62,11 @@ public class ClientsAccount {
             System.out.println("Withdraw failed insufficient funds!");
         }
 
-        System.out.println("balance : " + client02.getBalance());
-
-        client02.setOwnerName("");
         client02.setOwnerName("Silvana Bernardo Alves");
+        client02.setOwnerName("");
+
+        client02.showAccount();
+
+        client02.isActive();
     }
 }
