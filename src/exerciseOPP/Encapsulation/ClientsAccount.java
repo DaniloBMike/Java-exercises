@@ -11,8 +11,8 @@ public class ClientsAccount {
         System.out.println();
 
         System.out.println("========Client01========");
-        client01.setOwnerName("Danilo Bernardo Alves");
         client01.setOwnerName("");
+        client01.setOwnerName("Danilo Bernardo Alves");
         client01.deposit(1000.0);
 
         if (client01.withdraw(750.0)) {
@@ -32,7 +32,7 @@ public class ClientsAccount {
 
         client01.showAccount();
 
-        client01.isActive();
+        client01.activeAccount();
 
         //Client02
         System.out.println();
@@ -67,6 +67,6 @@ public class ClientsAccount {
 
         client02.showAccount();
 
-        client02.isActive();
+        client02.activeAccount();
     }
 }

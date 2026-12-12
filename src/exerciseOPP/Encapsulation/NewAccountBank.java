@@ -40,11 +40,11 @@ public class NewAccountBank {
                 }
 
                 public void setOwnerName(String newOwnerName){
-                       if (!ownerName.isEmpty()){
+                       if (!newOwnerName.isEmpty()){
                            this.ownerName = newOwnerName;
                        }
                        else {
-                           System.out.println("Owner Name cannot be Empty");
+                           System.out.println("Cannot be empty");
                        }
                 }
                 //Methods
@@ -70,27 +70,27 @@ public class NewAccountBank {
 
                 }
 
-                public void showAccount() {
-                        System.out.println("The owner name : " + getOwnerName());
-                        System.out.println("The account number : " + getAccountNumber());
-                        System.out.println("The owner age : " + getOwnerAge());
-                        System.out.println("Your balance : " + getBalance());
-                }
 
-                public boolean active() {
+                public boolean isActive() {
 
                         return !ownerName.isEmpty() && !accountNumber.isEmpty() && balance > 0 && ownerAge >= 18;
                 }
 
-                public void isActive() {
+                public void activeAccount() {
 
-                        if (active()) {
+                        if (isActive()) {
                                 System.out.println("Active and verified account ");
                         }
                         else {
                                 System.out.println("Verified account, not active ");
                         }
 
+                }
+                public void showAccount() {
+                        System.out.println("The owner name : " + getOwnerName());
+                        System.out.println("The account number : " + getAccountNumber());
+                        System.out.println("The owner age : " + getOwnerAge());
+                        System.out.println("Your balance : " + getBalance());
                 }
 
 }
