@@ -5,8 +5,8 @@ public class NewAccountBank {
                 //Attributes
 
                 private String ownerName;
-                private String accountNumber;
-                private int ownerAge;
+                private  String accountNumber;
+                private  int ownerAge;
                 private double balance;
 
 
