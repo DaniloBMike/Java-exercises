@@ -27,7 +27,34 @@ public class ParkingLot {
 
     }
 
+    //GETs
+
+    public String getLOtName() {
+        return this.lotName;
+    }
+
+    public int getCapacity() {
+        return this.capacity;
+    }
+
+    public int getOccupiedSpots() {
+        return this.occupiedSpots;
+    }
+
+    public double getHourlyRate() {
+        return this.hourlyRate;
+    }
+
+    //SET
+
+    public void setHourlyRate(double hourlyRate) {
+        if (hourlyRate <= 0) {
+            System.out.println("Hourly Rate invalid");
+        }
+    }
+
     
+
 
 
 }
