@@ -8,6 +8,8 @@ public class ClientsAccount {
 
         NewAccountBank client01 = new NewAccountBank("Danilo", "7525-67",25);
 
+        client01.deposit(10000);
+
         System.out.println();
 
         System.out.println("========Client01========");
