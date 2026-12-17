@@ -53,8 +53,19 @@ public class ParkingLot {
         }
     }
 
-    
+    //Methods
 
+    public boolean isFull() {
+       return (occupiedSpots >= capacity);
+    }
 
+    public int freeSpots() {
+        return this.capacity - occupiedSpots;
+    }
 
+    public boolean carEnters() {
+        if (occupiedSpots < capacity) {
+            occupiedSpots++;
+        }
+    }
 }
