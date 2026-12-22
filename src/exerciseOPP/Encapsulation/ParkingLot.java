@@ -64,8 +64,32 @@ public class ParkingLot {
     }
 
     public boolean carEnters() {
-        if (occupiedSpots < capacity) {
+        if (!isFull()) {
             occupiedSpots++;
+            return true;
         }
+        else {
+            return false;
+        }
+    }
+
+    public boolean carLeaves() {
+        if (occupiedSpots > 0) {
+            occupiedSpots--;
+            return true;
+        }
+        else {
+            return false;
+        }
+    }
+
+    public double occupancyPercentage() {
+       return (double) occupiedSpots / capacity * 100;
+
+    }
+
+    public void showStatus() {
+        System.out.println("Parking lot Name " + this.lotName);
+        System.out.println("No parking lots available" + );
     }
 }
