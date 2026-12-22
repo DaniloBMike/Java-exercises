@@ -90,6 +90,8 @@ public class ParkingLot {
 
     public void showStatus() {
         System.out.println("Parking lot Name " + this.lotName);
-        System.out.println("No parking lots available" + );
+        System.out.println("No parking lots available " + isFull());
+        System.out.println("Free spots " + freeSpots());
+        System.out.println();
     }
 }
